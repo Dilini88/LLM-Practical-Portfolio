@@ -17,11 +17,11 @@ To apply Large Language Models (LLMs) as a product-development partner to solve 
 
 ## 4. Results and Evidence
 ### LLM Prompting & Ideation Evidence
-![LLM Brainstorming - Part 1](screenshots/llm-chat1.png)
-![LLM Brainstorming - Part 2](screenshots/llm-chat2.png)
-![LLM Brainstorming - Part 3](screenshots/llm-chat3.png)
-![LLM Brainstorming - Part 4](screenshots/llm-chat4.png)
-![LLM Brainstorming - Part 5](screenshots/llm-chat5.png)
+![LLM Brainstorming - Part 1](screenshots/llm-chat1.PNG)
+![LLM Brainstorming - Part 2](screenshots/llm-chat2.PNG)
+![LLM Brainstorming - Part 3](screenshots/llm-chat3.PNG)
+![LLM Brainstorming - Part 4](screenshots/llm-chat4.PNG)
+![LLM Brainstorming - Part 5](screenshots/llm-chat5.PNG)
 
 ### Visual Prototype / Mock-up
 ![UniFlow AI Prototype](screenshots/mockup.png)
